@@ -24,12 +24,7 @@ jobs:
           java-version: 17
 
       - name: Install dependencies
-        env:
-          npm_config_prefix: ""
-          NPM_CONFIG_PREFIX: ""
-        run: |
-          unset npm_config_prefix NPM_CONFIG_PREFIX npm_config_local_prefix
-          npm --prefix "$PWD" install
+        run: npm install
 
       - name: Add Android platform & sync
         run: |
