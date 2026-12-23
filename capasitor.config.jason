@@ -1,8 +1,5 @@
 {
-  "appId": "id.dompetku.app",
+  "appId": "com.dompetku.app",
   "appName": "Dompetku",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "webDir": "www"
 }
