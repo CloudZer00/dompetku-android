@@ -31,7 +31,8 @@ jobs:
 
       - name: Add Android platform & sync
         run: |
-          npx cap add android
+          cat capacitor.config.json
+          npx cap add android --app-id com.dompetku.app --name "Dompetku" || npx cap add android
           npx cap sync android
 
       - name: Build Debug APK
