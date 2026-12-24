@@ -35,6 +35,10 @@ jobs:
           npx cap add android --app-id com.dompetku.app --name "Dompetku" || npx cap add android
           npx cap sync android
 
+      - name: Generate app icon & splash
+        run: |
+          npx capacitor-assets generate --android --iconBackgroundColor '#0d1017' --iconBackgroundColorDark '#0d1017' --splashBackgroundColor '#0c0f18' --splashBackgroundColorDark '#0c0f18'
+
       - name: Build Debug APK
         working-directory: android
         run: ./gradlew assembleDebug
